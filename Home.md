@@ -5,3 +5,11 @@
 ![Use Case Diagram](https://github.com/STC31-TEAM/appeal_docs/blob/main/uml/out/STC31%20Use%20Case%20Diagram.png)
 * Диаграмма классов
 ![Class Diagram](https://github.com/STC31-TEAM/appeal_docs/blob/main/uml/out/STC31%20Class%20Diagram.png)
+
+
+## Описание базы данных DB Appeal: 
+![](https://github.com/STC31-TEAM/appeal_docs/blob/main/DB_Appeal/out/REG_USERS__COMPANIES.PNG)
+
+![](https://github.com/STC31-TEAM/appeal_docs/blob/main/DB_Appeal/out/Roles_TypeServices_Tickets_TicketsUsers.PNG)
+
+![](https://github.com/STC31-TEAM/appeal_docs/blob/main/DB_Appeal/out/AlbomLinks_Country_City_Street.PNG)
