@@ -1,4 +1,4 @@
-UML диаграммы:
+## UML диаграммы:
 * Диаграмма прецендентов
 
 ![Use Case Diagram](https://github.com/STC31-TEAM/appeal_docs/blob/main/uml/out/STC31%20Use%20Case%20Diagram.png)
